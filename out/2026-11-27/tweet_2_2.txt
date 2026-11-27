@@ -1,0 +1,3 @@
+The dashboard tests two key scenarios: processing 512 input tokens at once, and generating 128 new tokens. All the data is public and updated weekly, so you can watch how performance changes as new software versions and AI models come out.
+
+#AI #Tech

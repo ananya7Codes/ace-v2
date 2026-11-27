@@ -1,0 +1,3 @@
+iFood built a platform that lets AI agents handle coding tasks across all 15,000 of their repositories automatically. Instead of each team solving the same problem separately, they created a simple API that launches remote agents in sandboxes to validate code…
+
+#AI #Tech

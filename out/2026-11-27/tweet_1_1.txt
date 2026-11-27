@@ -1,0 +1,5 @@
+Researchers used AWS's new Trainium3 chip to generate AI videos nearly as fast as expensive GPU setups. A 10-second video with sound took 22-23 seconds to create, matching performance from Lightricks' own API while using a fraction of the machine.
+
+The team b…
+
+#AI #Tech

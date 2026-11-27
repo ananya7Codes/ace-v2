@@ -1,0 +1,3 @@
+Researchers are building practical guides for training multiple AI agents to work together as swarms. The challenge: agents need to learn how to communicate effectively, and simply adding more agents doesn't automatically improve performance. A new blog serie…
+
+#AI #Tech

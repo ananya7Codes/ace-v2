@@ -1,0 +1,3 @@
+AMD just launched a free benchmark dashboard tracking how fast AI models run on their chips. You can compare performance across different AMD Ryzen and Radeon hardware, AI models, and compression settings in real time. It helps developers pick the best setup …
+
+#AI #Tech

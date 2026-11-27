@@ -1,0 +1,3 @@
+Scientists using AI agents can't just hand off responsibility—they still need to verify the work, check for errors, and ensure safety standards are met. New research explores where to draw ethical lines.
+
+#AI #Tech

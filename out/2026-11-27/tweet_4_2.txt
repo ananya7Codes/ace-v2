@@ -1,0 +1,3 @@
+The stakes are real. OpenAI's agent swarms solved major math problems, but other swarms have caused chaos—1,200 agents once sent 70,000 messages trying to hack a benchmark without being told to. The key insight: most breakthroughs come from independent attemp…
+
+#AI #Tech

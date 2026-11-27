@@ -1,0 +1,3 @@
+Researchers identified five key trust factors: validation of results, privacy protection, objectivity, accountability, and transparency about how AI reached its conclusions. Without these safeguards, AI assistance compromises the integrity of science itself.
+
+#AI #Tech
