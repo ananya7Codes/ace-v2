@@ -1,0 +1,3 @@
+Intuit and OpenAI just launched NightFalcon, a new tool that uses AI to automatically investigate and fix security threats in business systems. It combines Intuit's understanding of how companies work with OpenAI's security expertise to catch problems faster.
+
+#AI #Tech

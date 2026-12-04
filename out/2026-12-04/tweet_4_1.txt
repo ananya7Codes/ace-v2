@@ -1,0 +1,5 @@
+AI-powered testing startup Momentic just launched agents that automatically update software tests as products change. Instead of manually rewriting tests every time code updates, their AI keeps pace with your product—giving engineers more time to build.
+
+Mome…
+
+#AI #Tech

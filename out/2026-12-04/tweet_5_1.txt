@@ -1,0 +1,3 @@
+Alibaba just released Qwen4, a powerful AI model that runs efficiently on regular devices. It handles text, images, and videos, remembers over a million tokens of context, and uses clever engineering to stay fast while staying smart.
+
+#AI #Tech

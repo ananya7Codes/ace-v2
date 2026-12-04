@@ -1,0 +1,3 @@
+The key trick: it only activates about 3.8 billion parameters per decision instead of using all 35 billion, making it cheaper to run. It also stores extra knowledge in a massive lookup table, letting it pack more intelligence into the same footprint.
+
+#AI #Tech
