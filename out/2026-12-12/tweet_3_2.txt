@@ -1,0 +1,3 @@
+The key insight: when agents disagree, sharing evidence can flip votes. If three agents pick answer A but one has better reasoning for answer B, they might switch after discussion—turning a wrong majority into a correct one.
+
+#AI #Tech

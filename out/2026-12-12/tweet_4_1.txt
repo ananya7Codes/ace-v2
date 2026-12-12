@@ -1,0 +1,3 @@
+Google's AI detection tool now checks images, video, and audio from multiple sources in one place. It looks for hidden watermarks and content credentials to help you spot AI-generated material.
+
+#AI #Tech

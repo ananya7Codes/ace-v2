@@ -1,0 +1,3 @@
+The detector works with watermarks from Google, OpenAI, NVIDIA, Apple, and others. So whether an image came from one company's AI or another, you can verify it in a single tool instead of checking each one separately.
+
+#AI #Tech

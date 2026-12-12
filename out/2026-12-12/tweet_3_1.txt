@@ -1,0 +1,3 @@
+Researchers are testing whether AI agents work better together or alone. They're comparing solo agents against teams that share information through a "message board," measuring if communication actually improves answers or just wastes computing power.
+
+#AI #Tech
