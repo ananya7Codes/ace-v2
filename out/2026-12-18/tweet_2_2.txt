@@ -1,0 +1,3 @@
+The finding reveals how instruction language shapes AI output. Even when both prompts say "use Arabic script," the model's underlying language understanding responds better to instructions in its target language. This matters for building accurate transcripti…
+
+#AI #Tech

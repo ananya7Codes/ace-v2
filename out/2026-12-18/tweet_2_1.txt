@@ -1,0 +1,3 @@
+NVIDIA's Arabic speech recognition model performs significantly better when given instructions in Arabic rather than English. Testing showed a 19.9% error rate reduction on Arabic audio, with the English prompt occasionally producing text in completely wrong …
+
+#AI #Tech

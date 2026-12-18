@@ -1,0 +1,3 @@
+IBM just released an improved AI system that lets smaller models work alongside powerful AI assistants. The new Granite Switch 4.1.2 makes decisions faster and more accurately by combining multiple specialized capabilities into one flexible model that doesn't…
+
+#AI #Tech

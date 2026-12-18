@@ -1,0 +1,3 @@
+Researchers updated Molmo 3, a vision-language AI model, to work efficiently with vLLM, an inference optimization tool. The model can now point to and segment objects in images using attention mechanisms instead of generating text coordinates, making it faste…
+
+#AI #Tech

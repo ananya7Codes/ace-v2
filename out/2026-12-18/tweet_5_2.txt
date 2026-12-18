@@ -1,0 +1,3 @@
+IBM tested this on their internal chatbot that handles 20,000 conversations daily. A smaller Granite model made routing decisions in 3.65 seconds versus 8.5 seconds with a bigger competitor model, while matching the bigger model's choices 85% of the time.
+
+#AI #Tech

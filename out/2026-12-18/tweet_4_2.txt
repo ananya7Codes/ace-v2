@@ -1,0 +1,3 @@
+The team had to get creative since vLLM wasn't designed for these kinds of complex model features. They added fake tokens to smuggle location data through the system and rewired how information flows, showing how infrastructure choices shape what AI models ca…
+
+#AI #Tech

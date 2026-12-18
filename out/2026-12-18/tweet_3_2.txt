@@ -1,0 +1,3 @@
+The key innovation: they trained one adapter using reinforcement learning that handles low, high, and extreme reasoning modes simultaneously. Most competitors train separate adapters for each mode, but this unified approach transfers knowledge better across a…
+
+#AI #Tech

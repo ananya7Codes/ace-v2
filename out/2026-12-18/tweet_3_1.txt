@@ -1,0 +1,3 @@
+OpenAI's researchers created a single AI adapter that works efficiently across all reasoning levels for coding tasks. On hard benchmarks, their Qwen4-35B model uses 21% fewer tokens than the base version while maintaining the same 69.3% solve rate, proving yo…
+
+#AI #Tech
